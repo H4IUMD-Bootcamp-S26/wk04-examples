@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin: 20px 0;
+    color: #b63c3c;
+}
+
+h2 {
+    background-color: #b63c3c;
+    color: white;
+    border-radius: 5px;
+    margin: 10px 0px;
+}
+
+section {
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 50vw;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#description {
+    margin-bottom: 20px;
+}
+
+#contact, address {
+    margin: 10px 0;
+}
+
+address {
+    font-style: normal;
+}
+
+.review {
+    margin: 15px 0;
+    padding: 15px;
+    background-color: #f1f1f1;
+    border-left: 5px solid #b63c3c;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.name {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.stars {
+    font-size: 1.2rem;
+}
+
+.experience {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.date {
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.explanation {
+    margin-top: 10px;
+}
+
+.comfort-item, .gourmet-item {
+    margin: 15px 0;
+}
+
+.dish {
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+.gourmet-item p {
+    margin: 5px 0 15px;
+}
+
+#custom-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    padding-left: 0;
+}
+
+.custom-option {
+    border: 2px solid;
+    border-radius: 20px;
+    padding: .5rem;
+    margin: .5rem 1rem;
+
+    width: 9rem;
+    height: 11rem;
+
+    background-color: #f1f1f1;
+}

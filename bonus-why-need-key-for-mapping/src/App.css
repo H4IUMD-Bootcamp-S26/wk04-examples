@@ -1,0 +1,11 @@
+#main-container {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
